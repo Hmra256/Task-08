@@ -27,7 +27,7 @@ public class EmployeeRegistrationSystem {
 
     public JFrame CreateFrame() {
 
-        frame = new JFrame("Employee Registration System");
+        frame = new JFrame("Employee Registration");
         frame.setSize(600, 500);
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setLayout(new BorderLayout());
